@@ -1,3 +1,5 @@
-# Mondiro Motion Craft
+# M Motion Craft
 
-Bản cài đặt Windows của Mondiro Motion Craft. Tải file .exe trong mục Releases.
+Bản cài đặt Windows của M Motion Craft. Tải file .exe trong mục Releases.
+
+Created by Mondiro
